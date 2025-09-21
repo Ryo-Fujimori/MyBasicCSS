@@ -1,0 +1,89 @@
+@charset "UTF-8";
+
+body {
+  margin: 0;
+}
+
+h1 {
+  background-color: skyblue;
+  /* デフォルトのマージンをリセット */
+  margin: 0;
+  /* フォントサイズとpタグのフォントサイズを合わせる */
+  font-size: 16px;
+  /* 太字を解除 */
+  font-weight: normal;
+  /* 中央揃え */
+  text-align: center;
+}
+
+/* 段落のスタイル */
+p {
+  /* 背景色 */
+  background-color: pink;
+
+  /* マージン */
+  /* margin: 0 0 0 16px; */
+  /* margin: 0; */
+  /* margin: 0 0 0 auto; */
+
+  /* autoは左右にのみ指定可能 */
+  /* margin: 0 auto; */
+
+  /* 上下にmarginを指定する場合、短いほうが打ち消される仕様 */
+  margin: 0px;
+
+  /* 幅 */
+  /* width: 160px; */
+
+  /* 高さ */
+  /* height:160px; */
+
+  /* ボーダーのスタイル */
+  /* border-width: 8px; */
+  /* border-style: solid; */
+  /* border-color: blue; */
+  /* border: 8px solid blue; */
+  /* 一括指定 */
+  /* border-top: 8px dashed blue;
+  border-bottom: 8px double blue; */
+
+  /* border: 8px solid blue; */
+
+  /* パディング */
+  /* padding-top: 16px;
+  padding-right: 16px;
+  padding-left: 16px;
+  padding-bottom: 16px; */
+
+  /* padding: 8px; */
+
+  /* paddingとborderの合計がwidthとheightに加算される */
+  /* box-sizing: border-box; */
+
+  /* コンテンツがあふれた場合、隠す */
+  /* overflow: hidden; */
+
+  /* コンテンツをスクロール可能にする */
+  /* overflow: scroll; */
+
+  /* 領域の角を丸める */
+  /* border-radius: 16px; */
+  /* 左上から時計回りに指定 */
+  /* border-radius: 16px 0 16px 32px; */
+  /* 正方形+border-radiusを50%にすると円形になる */
+  /* border-radius: 50%; */
+  
+  
+  /* 領域に影をつける */
+  /* 1つ目の値: 横方向のずれ */
+  /* 2つ目の値: 縦方向のずれ */
+  /* 3つ目の値: ぼかしの大きさ */
+  /* box-shadow: 8px 8px 8px gray; */
+  /* 最近は全方向にうっすら影をつけるのが流行り */ 
+  /* box-shadow: 0 0 8px gray; */
+
+  /* 太字にする */
+  font-weight: bold;
+  /* 右揃え */
+  text-align: right;
+}
